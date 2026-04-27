@@ -1,0 +1,19 @@
+# Hermes-agent Docker Environment .gitignore
+
+# Persistence Data (Contains API keys, secrets, and agent memory)
+data/
+Projects/
+knowledge/
+
+# Environment Variables
+.env
+
+# Docker logs
+*.log
+
+# Session Memory (Handoff notes for future AI sessions)
+MEMORIES.md
+
+# OS generated files
+.DS_Store
+Thumbs.db

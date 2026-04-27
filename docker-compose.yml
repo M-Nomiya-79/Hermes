@@ -1,0 +1,15 @@
+services:
+  hermes-agent:
+    image: nousresearch/hermes-agent
+    container_name: hermes-agent
+    volumes:
+      - ./data:/opt/data
+      - ./knowledge:/opt/knowledge
+      - ./Projects:/opt/projects
+    ports:
+      - "8642:8642"
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
